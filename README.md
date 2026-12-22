@@ -28,4 +28,4 @@ My VS Code extensions have more than **15 million installs**.
 
 [X @john_papa](https://x.com/john_papa) · [LinkedIn](https://www.linkedin.com/in/papajohn)
 
-😄 He/Him · ⚡ Fun fact: all things Disney
+⚡ Fun fact: all things Disney
