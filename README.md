@@ -12,7 +12,7 @@ My VS Code extensions have more than **15 million installs**.
 #### Classics
 
 - [Angular Style Guide](https://github.com/johnpapa/angular-styleguide): 23.5k ★
-- [toastr](https://github.com/CodeSeven/toastr): simple JavaScript toast notifications, 12k ★
+- [toastr](https://github.com/CodeSeven/toastr): simple JavaScript toast notifications, 12k ★ and over 250,000 npm downloads a week
 - [shopathome](https://github.com/johnpapa/shopathome): one app built in Angular, React, Svelte and Vue
 - VS Code extensions:
   - [Angular Snippets](https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2): 5.5M installs
