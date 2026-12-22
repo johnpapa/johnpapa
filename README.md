@@ -6,7 +6,7 @@ My VS Code extensions have more than **15 million installs**.
 
 #### Now shipping
 
-- [Peacock for Claude](https://github.com/johnpapa/peacock-claude): a color, an icon and a status for each Claude Code session. It's the sibling of [Peacock for VS Code](https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock), which has 4.5M installs.
+- [Peacock for Claude](https://github.com/johnpapa/peacock-claude): a color, an icon and a status for each Claude Code session. It's the sibling of [Peacock for VS Code](https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock), which has 4.6M installs.
 - [ai-ready](https://github.com/johnpapa/ai-ready): makes any repo ready for coding agents, with AGENTS.md, CI and issue templates. Works in Claude Code, GitHub Copilot, Codex and Cursor.
 
 #### Classics
@@ -23,7 +23,6 @@ My VS Code extensions have more than **15 million installs**.
 #### Teaching and writing
 
 - [Pluralsight courses](https://www.pluralsight.com/authors/john-papa), including governance and security with GitHub Copilot
-- [johnpapa.net](https://johnpapa.net)
 
 #### Find me
 
